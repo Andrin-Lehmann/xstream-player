@@ -9,9 +9,9 @@
         "play_episode" : ["title", "season", "episode"]
     },
     "play_movie" : [
-        "RunPlugin(plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch&searchterm={clearname}&sMediaType=movie)"
+        "RunPlugin(plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch)"
     ],
     "play_episode" : [
-        "RunPlugin(plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch&searchterm={clearname}&sMediaType=tvshow)"
+        "RunPlugin(plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch)"
     ]
 }
