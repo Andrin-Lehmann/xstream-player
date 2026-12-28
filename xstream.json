@@ -1,0 +1,12 @@
+{
+    "name" : "xStream",
+    "plugin" : "plugin.video.xstream",
+    "priority" : 100,
+    "is_resolvable" : "false",
+    "assert" : {
+        "play_movie" : ["title"],
+        "play_episode" : ["title", "season", "episode"]
+    },
+    "play_movie" : "plugin://plugin.video.xstream/?function=globalSearch&searchterm={title}",
+    "play_episode" : "plugin://plugin.video.xstream/?function=globalSearch&searchterm={title}"
+}
