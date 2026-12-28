@@ -3,15 +3,10 @@
     "plugin" : "plugin.video.xstream",
     "priority" : 100,
     "is_resolvable" : "false",
-    "make_playlist" : "false",
     "assert" : {
         "play_movie" : ["title"],
         "play_episode" : ["title", "season", "episode"]
     },
-    "play_movie" : [
-        "RunPlugin(plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch)"
-    ],
-    "play_episode" : [
-        "RunPlugin(plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch)"
-    ]
+    "play_movie" : "plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch",
+    "play_episode" : "plugin://plugin.video.xstream/?function=globalSearch&params=0&site=globalSearch"
 }
