@@ -4,9 +4,9 @@
     "priority" : 100,
     "is_resolvable" : "false",
     "assert" : {
-        "play_movie" : ["title"],
-        "play_episode" : ["title", "season", "episode"]
+        "play_movie" : ["tmdb"],
+        "play_episode" : ["tmdb", "season", "episode"]
     },
-    "play_movie" : "plugin://plugin.video.xstream/?function=globalSearch&searchterm={title}",
-    "play_episode" : "plugin://plugin.video.xstream/?function=globalSearch&searchterm={title}"
+    "play_movie" : "plugin://plugin.video.xstream/?function=DoSearch&site=globalSearch&searchterm={title}",
+    "play_episode" : "plugin://plugin.video.xstream/?function=DoSearch&site=globalSearch&searchterm={title}"
 }
